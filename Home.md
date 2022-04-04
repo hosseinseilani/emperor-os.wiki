@@ -10,7 +10,7 @@ info.emperor.os@gmail.com
 #Best available programming software and tools
 
 Emperor-OS has over 500 apps and 150 utility tools which are all in one ISO for programming and data science. It is a complete Linux operating system that is customized to run from CD, USB flash drive, hard drive or other Bootable Storage Medias. It comes in 64 bit ISO and has 7 desktops. Furthermore, it also supports several programming languages and developing tools. Moreover, it is distributed as a Live ISO image and can also be installed in your computer. Emperor-OS Linux is a non-commercial, special purpose Linux distribution designed for beginner and power users who appreciate working with programming, developing, big data and data analysis tools.
-<img src="https://github.com/hosseinseilani/emperor-os/blob/master/screenshots/tools.png">
+<img src="https://github.com/hosseinseilani/emperor-os/raw/master/screenshots/8.JPG">
 
 #It is a special linux OS:
 
@@ -19,7 +19,7 @@ It comes with many tools for both programming and desktop users. In addition, it
 <img src="https://github.com/hosseinseilani/emperor-os/raw/master/screenshots/11.jpg">
 #Sample Desktop
 <p>
-<img src="https://github.com/hosseinseilani/emperor-os/raw/master/screenshots/menu1.JPG">
+<img src="https://github.com/hosseinseilani/emperor-os/raw/master/screenshots/login.PNG">
 <p>
 21 GB : Hard disk size recommended for a full setup. 
 4 GB: RAM minimum, but 4 GB or more recommended.
