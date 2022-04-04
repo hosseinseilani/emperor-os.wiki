@@ -16,7 +16,7 @@ Emperor-OS has over 500 apps and 150 utility tools which are all in one ISO for 
 
 It comes with many tools for both programming and desktop users. In addition, it has a customized grub boot menu with two kernel release, Plymouth theme, customized login window with 5 selective desktop to login and default username and password. Also, it has quick Emperor Panel, quick run app menu to search your app, beautiful Cairo-dock and Conky theme, 7 pre-installed and pre-configured desktops (XFCE, LXDE,LXQT, Open Box, KDE plasma, Mate and deepin). It has 2 browsers for the web, two groups of developing tools, fun games, many graphic tools and file managers and you can manage Emails, Rip CDs and watch video, play music, burn CDs and DVDs, manage and organize pictures. It also includes the LibreOffice which allows you to write letters, do spreadsheets, drawings and slide presentations; it has many settings and accessories. Everything you can do with other operating systems, you can do in emperor-OS.
 <p></p>
-<img src="https://github.com/hosseinseilani/emperor-os/raw/master/screenshots/11.jpg">
+<img src="https://github.com/hosseinseilani/emperor-os/blob/master/screenshots/login.PNG">
 #Sample Desktop
 <p>
 <img src="https://github.com/hosseinseilani/emperor-os/raw/master/screenshots/menu1.JPG">
