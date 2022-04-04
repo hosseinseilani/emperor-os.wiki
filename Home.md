@@ -19,7 +19,7 @@ It comes with many tools for both programming and desktop users. In addition, it
 <img src="https://github.com/hosseinseilani/emperor-os/raw/master/screenshots/11.jpg">
 #Sample Desktop
 <p>
-<img src="https://github.com/hosseinseilani/emperor-os/raw/master/screenshots/login.PNG">
+<img src="https://github.com/hosseinseilani/emperor-os/raw/master/screenshots/menu1.JPG">
 <p>
 21 GB : Hard disk size recommended for a full setup. 
 4 GB: RAM minimum, but 4 GB or more recommended.
